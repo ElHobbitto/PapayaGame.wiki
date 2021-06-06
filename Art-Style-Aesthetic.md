@@ -12,10 +12,10 @@ The style now follows a line art focused direction with cell shading, with thick
 # UI Moodboards and design
 
 ## Cooking UI (dated  — 03/15/2021)
-**(insert image here)**
+![Cooking UI Moodboard](https://cdn.discordapp.com/attachments/819073960590704661/820986050846523392/Moodboard.jpg)
 
 ## Overworld UI
-**(insert image here)**
+![Overworld UI Moodboard](https://user-images.githubusercontent.com/79950970/120926367-18d54900-c70f-11eb-8b61-14f67d7b5bb9.jpg)
 
 ## Dialogue UI
-**(insert image here)**
+![Dialogue UI Moodboard](https://user-images.githubusercontent.com/79950970/120926368-1a067600-c70f-11eb-9d99-0a4e6b536d8c.png)
