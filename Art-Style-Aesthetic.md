@@ -6,7 +6,7 @@ The initial art style document [Papaya - Style Guide](https://discordapp.com/cha
 
 The style now follows a line art focused direction with cell shading, with thick 15pt lines on the outside and 8px line for detail. (Art style follows 2B in the example)
 
-**(insert image here)**
+![Art Style Character](https://user-images.githubusercontent.com/79950970/120926213-9482c600-c70e-11eb-93ac-bc136e5e5e17.png)
 
 
 # UI Moodboards and design
