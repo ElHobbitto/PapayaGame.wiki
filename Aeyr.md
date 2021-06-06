@@ -1,6 +1,6 @@
 Aeyr, when Papaya comes across her, had been living in the cave alone for months trying to regain her strength after a particularly bad injury crippled her and has been trying to find her kin. As he is a Dragonborn she has an immense dislike of Papaya but in her weakened state and desperate for any news on the Seraphs she’s willing to work with him but for a price (healing food)
 
-Character Description:
+# Character Description:
 
 Name: Aeyr 
 
@@ -18,7 +18,7 @@ Hair colour: white
 
 Eye colour: Gold 
 
-Concept Art
+# Concept Art
 
 ![concept art hair](https://user-images.githubusercontent.com/79950970/120931728-74aacc80-c725-11eb-9454-b98cddfd7504.jpg)
 ![concept armour](https://user-images.githubusercontent.com/79950970/120931733-770d2680-c725-11eb-85cc-4cc03b9953e6.jpg)
